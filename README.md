@@ -1,6 +1,6 @@
 # Aykah - آيكة
 
-**A sustainable, IoT-powered smart waste management system**
+**A solar-powered IoT smart bin: a Raspberry Pi, an ultrasonic fill sensor, a live LCD readout and air filtration, in one low-cost build**
 
 [![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat&logo=raspberrypi&logoColor=white)](https://www.raspberrypi.com/)
 [![Solar powered](https://img.shields.io/badge/Power-Solar-F5A623?style=flat)](#system)
@@ -14,51 +14,64 @@
 
 ## Overview
 
-Aykah is a research and innovation project on how emerging technologies can address real environmental problems through intelligent waste management.
+Aykah is a smart bin I designed and built from scratch. It runs on its own solar power, measures how full it is in real time, shows that status to people walking up to it, and filters the air around it, all on low-cost, off-the-shelf hardware.
 
-The system combines IoT sensing, real-time monitoring, an interactive LCD interface, LED indicators, air filtration and solar-powered operation in an affordable smart bin. It is designed to encourage responsible waste disposal while making collection more efficient.
+It started as my high school research project and became the work that recognised me as the **youngest Saudi UN researcher in modern technologies**, through the Young Researchers Award at UNCCD COP16.
 
-Aykah began as a scientific research project. It reflects my interest in applying sustainable technologies to practical, scalable solutions aligned with Saudi Vision 2030 and the United Nations Sustainable Development Goals (SDGs).
+## How it works
 
-## Highlights
+```mermaid
+flowchart LR
+    S[Solar panel] --> P[Power supply]
+    P --> R[Raspberry Pi]
+    P --> F[Air filtration]
+    U[Ultrasonic sensor<br>mounted in the lid] -- echo time --> R
+    R -- fill level --> L[LCD interface]
+    R -- status --> D[LED indicators]
+```
 
-- Green, cost-effective technologies at the core of the design
-- Community study with **222 participants**
-- Focus on sustainability and smart cities
-- Young Researchers Award (Modern Technologies) at UNCCD COP16
-- Intellectual property procedures in progress
+1. **Sensing.** An ultrasonic sensor sits above the waste and sends out a pulse. The time the echo takes to come back gives the distance to the top of the waste: distance = speed of sound × echo time ÷ 2.
+2. **Processing.** The Raspberry Pi reads the sensor continuously and turns that distance into a fill level for the bin: the closer the waste is to the sensor, the fuller the bin.
+3. **Feedback.** The fill level and status go to the LCD for anyone using the bin, and the LEDs show the bin's state at a glance, so it's readable from a distance.
+4. **Power.** A solar panel powers the electronics, so the bin doesn't need a mains connection and can be placed anywhere outdoors.
+5. **Air.** An air filtration unit cleans the air around the bin to cut odours.
 
-## System
+## Hardware
 
-| Component | Role |
+| Component | Role in the system |
 | --- | --- |
-| Raspberry Pi | Controller for sensing, display and status logic |
-| Ultrasonic sensor | Distance sensing for real-time monitoring |
-| LCD interface | Shows information to the user |
-| LED status indicators | Signal the bin's state at a glance |
-| Solar panel | Powers the system for autonomous operation |
-| Air filtration | Filters the air around the bin |
+| **Raspberry Pi** | The controller: reads the sensor, computes the fill level and drives the display and indicators |
+| **Ultrasonic sensor** | Non-contact distance measurement from the lid down to the waste, for real-time fill monitoring |
+| **LCD interface** | Shows the bin's fill status and information to the user |
+| **LED status indicators** | Show the bin's state at a glance |
+| **Solar panel** | Powers the system for autonomous, off-grid operation |
+| **Air filtration** | Filters the air around the bin |
 
-## Development
+**Design choices**
 
-1. **Concept design.** A conceptual study of how intelligent technologies could improve waste management while staying affordable and sustainable.
-2. **Digital design.** The concept grew into a complete system design integrating sensing, renewable energy and user interaction.
-3. **Prototype construction.** The first physical build validated the structure before any electronics were added.
-4. **Electronics integration.** The controller, sensor, display, indicators, solar panel and air filtration were added in stages.
-5. **Final prototype.** The completed bin brings the structure and the electronics together as one working system.
+- **Non-contact sensing.** An ultrasonic sensor never touches the waste, so it doesn't get dirty or damaged, and it works for any kind of rubbish.
+- **Off-the-shelf parts.** Every component is cheap and easy to find, which keeps the bin affordable enough to deploy in numbers.
+- **Off-grid by design.** Solar power means no wiring to install, so the bin can go wherever people need it.
+- **Built for people, not just collectors.** The LCD and LEDs give feedback to the person throwing something away, not only to the collection team.
+
+## Build process
+
+1. **Concept design.** A study of how intelligent technologies could improve waste management while staying affordable and sustainable.
+2. **Digital design.** The concept became a full system design bringing sensing, renewable energy and user interaction together.
+3. **Structural prototype.** The first physical build validated the body of the bin before any electronics went in.
+4. **Electronics integration.** The controller, sensor, display, indicators, solar panel and air filtration were added and tested in stages.
+5. **Final prototype.** The finished bin brings the structure and the electronics together as one working system.
 
 ## Research methodology
 
-The project combines qualitative and quantitative methods:
+Alongside the build, the project combined qualitative and quantitative research:
 
 - Literature review
-- Prototype development
+- Prototype development and evaluation
 - User-centred design
-- Community surveys
-- Prototype evaluation
-- Data analysis
+- Community surveys and data analysis
 
-A public survey of **222 participants** evaluated waste disposal behaviour, environmental awareness and public acceptance of smart waste technologies.
+A public survey of **222 participants** looked at how people actually dispose of waste, their environmental awareness, and whether they would accept smart waste technology. Those answers shaped the user-facing side of the design.
 
 ## Impact
 
@@ -70,7 +83,7 @@ Aykah was developed to show how emerging technologies can improve urban sustaina
 
 ## Recognition
 
-- **Young Researchers Award, Modern Technologies**, United Nations Convention to Combat Desertification (UNCCD) COP16, 2024
+- **Young Researchers Award, Modern Technologies**, United Nations Convention to Combat Desertification (UNCCD) COP16, 2024, which made me the youngest Saudi UN researcher in modern technologies
 - Featured in the [Saudi Gazette](https://saudigazette.com.sa/article/664214/saudi-arabia/how-curiosity-led-a-saudi-teenager-to-develop-a-un-award-winning-smart-waste-management-solution)
 
 ## Citation
