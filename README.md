@@ -16,7 +16,7 @@
 
 Aykah is a smart bin I designed and built from scratch. It runs on its own solar power, measures how full it is in real time, shows that status to people walking up to it, and filters the air around it, all on low-cost, off-the-shelf hardware.
 
-It started as my high school research project and became the work that recognised me as the **youngest Saudi UN researcher in modern technologies**, through the Young Researchers Award at UNCCD COP16.
+It started as my high school research project and won me the **Young Researchers Award (Modern Technologies) at UNCCD COP16** when I was 16.
 
 ## How it works
 
@@ -83,7 +83,7 @@ Aykah was developed to show how emerging technologies can improve urban sustaina
 
 ## Recognition
 
-- **Young Researchers Award, Modern Technologies**, United Nations Convention to Combat Desertification (UNCCD) COP16, 2024, which made me the youngest Saudi UN researcher in modern technologies
+- **Young Researchers Award, Modern Technologies**, United Nations Convention to Combat Desertification (UNCCD) COP16, 2024, received at 16
 - Featured in the [Saudi Gazette](https://saudigazette.com.sa/article/664214/saudi-arabia/how-curiosity-led-a-saudi-teenager-to-develop-a-un-award-winning-smart-waste-management-solution)
 
 ## Citation
