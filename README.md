@@ -6,6 +6,9 @@
 [![Solar powered](https://img.shields.io/badge/Power-Solar-F5A623?style=flat)](#system)
 [![Award: UNCCD COP16](https://img.shields.io/badge/Award-UNCCD%20COP16-009EDB?style=flat)](#recognition)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0007--9887--0280-A6CE39?style=flat&logo=orcid&logoColor=white)](https://orcid.org/0009-0007-9887-0280)
+[![Patent](https://img.shields.io/badge/Patent-SA49506833-a855e0?style=flat)](#recognition)
+[![Bronze: i3EC'26](https://img.shields.io/badge/Bronze-i3EC%E2%80%9926-cd7f32?style=flat)](#recognition)
+[![License: CC0-1.0](https://img.shields.io/github/license/nelmkt/Smart-Bin-Aykah?style=flat)](LICENSE)
 
 <p align="center">
   <img src="images/prototype.jpg" width="420" alt="The Aykah smart bin prototype: a metal bin with a front disposal opening, three circular ports on the side and the Aykah leaf logo">
