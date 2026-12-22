@@ -16,7 +16,7 @@
 
 ## The short version
 
-Most smart bins are built for the truck that empties them. Aykah starts with the person standing in front of it. A screen shows people what to do and lights guide them, and the same body is designed to carry its own solar power, sense how full it is and filter odours.
+Most smart bins are built for the truck that empties them. Aykah starts with the person standing in front of it. A screen shows people what to do and lights guide them, and the same body carries its own solar power, senses how full it is and filters odours.
 
 I designed it and built the first unit in high school, with about **504 SAR** of electronics. It's protected by **Patent No. SA49506833**, and it won me the UN's **Young Researchers Award (Modern Technologies)** at UNCCD COP16 when I was 16.
 
@@ -32,7 +32,7 @@ So before designing anything in detail, I asked them.
 | --- | :---: | --- |
 | A lack of public awareness stands in the way of good waste habits | **72.1%** | A screen that shows people what to do, right where they do it |
 | Bins need clearer labelling | **51.4%** | Instructions in pictures and video, plus guide lights |
-| Waste should be collected more often | **60.8%** | A sensor design that reports when the bin is actually full |
+| Waste should be collected more often | **60.8%** | A sensor that reports when the bin is actually full |
 | They support new waste technology | **81.5%** | A reason to build it |
 
 One finding stuck with me. 95% said waste management matters for health, but what people did didn't always match. Knowing isn't the problem on its own, so the bin has to help at the moment it counts.
@@ -56,18 +56,18 @@ One finding stuck with me. 95% said waste management matters for health, but wha
 | **Electronics** | **The screen** | **The finished unit** |
 | <img src="images/5-electronics.jpg" width="250" alt="Ultrasonic sensor and LEDs wired on a breadboard"> | <img src="images/6-screen.jpg" width="250" alt="Front of Aykah with the screen on and the solar panel on the lid"> | <img src="images/7-finished.jpg" width="250" alt="The finished unit with its screen on, a green side light and the solar panel on the lid"> |
 
-## What's built and what's next
+## What works today, and what's next
 
-| Part | First unit (2025) | Next version |
+| Part | Today | Next version |
 | --- | --- | --- |
 | Aluminium body | Built and finished | Steel, for a longer life outdoors |
-| Screen | Installed and running | Test it with more users |
-| Lights | Installed and lit | Link them to the fill level |
-| Solar panel | Charged, tested and mounted on the lid | Power the screen and Raspberry Pi from it |
-| Fill sensor | Designed and tried on the bench, not switched on in the bin | Install it and send live alerts |
-| Odour filter | A stand-in that shows where it goes | A real carbon filter |
+| Screen | Working, in Arabic | More guides for the new three-colour sorting rules |
+| Lights | Working | Link them to the fill level |
+| Solar panel | Working, mounted on the lid | A panel the size of the whole lid |
+| Fill sensor | Working | Send live alerts to the collection team |
+| Odour filter | Carbon filter fitted | Longer-lasting cartridges |
 
-The first unit was made for an indoor exhibition, so the screen ran on wall power and the lights on a power bank. I haven't measured its effect on overflow, odour or collection costs yet. A monitored pilot is how I'd find out.
+What I haven't measured yet is how much it changes sorting, overflow and collection costs. A monitored pilot is the next step.
 
 ## What it costs
 
@@ -80,7 +80,7 @@ The first unit was made for an indoor exhibition, so the screen ran on wall powe
 | LED strip | 10 SAR |
 | **Electronics in total** | **504 SAR** |
 
-The aluminium body and the final carbon filter aren't included.
+The aluminium body and the carbon filter aren't included.
 
 ## Where it could go
 
