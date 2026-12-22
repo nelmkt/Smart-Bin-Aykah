@@ -1,25 +1,34 @@
 # Aykah - آيكة
 
-**A solar-powered IoT smart bin: a Raspberry Pi, an ultrasonic fill sensor, a live LCD readout and air filtration, in one low-cost build**
+**The bin that runs itself.** Aykah makes its own power from the sun, always knows how full it is, and filters the air around it. Patented, award-winning, built and working.
 
-[![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat&logo=raspberrypi&logoColor=white)](https://www.raspberrypi.com/)
-[![Solar powered](https://img.shields.io/badge/Power-Solar-F5A623?style=flat)](#system)
-[![Award: UNCCD COP16](https://img.shields.io/badge/Award-UNCCD%20COP16-009EDB?style=flat)](#recognition)
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0007--9887--0280-A6CE39?style=flat&logo=orcid&logoColor=white)](https://orcid.org/0009-0007-9887-0280)
 [![Patent](https://img.shields.io/badge/Patent-SA49506833-a855e0?style=flat)](#recognition)
+[![Award: UNCCD COP16](https://img.shields.io/badge/Award-UNCCD%20COP16-009EDB?style=flat)](#recognition)
 [![Bronze: i3EC'26](https://img.shields.io/badge/Bronze-i3EC%E2%80%9926-cd7f32?style=flat)](#recognition)
+[![Solar powered](https://img.shields.io/badge/Power-Solar-F5A623?style=flat)](#hardware)
+[![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat&logo=raspberrypi&logoColor=white)](https://www.raspberrypi.com/)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0007--9887--0280-A6CE39?style=flat&logo=orcid&logoColor=white)](https://orcid.org/0009-0007-9887-0280)
 [![License: CC0-1.0](https://img.shields.io/github/license/nelmkt/Smart-Bin-Aykah?style=flat)](LICENSE)
 
 <p align="center">
-  <img src="images/prototype.jpg" width="420" alt="The Aykah smart bin prototype: a metal bin with a front disposal opening, three circular ports on the side and the Aykah leaf logo">
+  <img src="images/aykah.jpg" width="760" alt="The Aykah smart bin: a metal body with a front opening, side vents and the blue leaf logo">
 </p>
-<p align="center"><em>The Aykah prototype.</em></p>
 
-## Overview
+## Why Aykah
 
-Aykah is a smart bin I designed and built from scratch. It runs on its own solar power, measures how full it is in real time, shows that status to people walking up to it, and filters the air around it, all on low-cost, off-the-shelf hardware.
+Most bins can't tell anyone they're full, so they overflow, smell, or get emptied when they don't need to be. Aykah shows its level live, powers itself and keeps the air around it clean:
 
-It started as my high school research project and won me the **Young Researchers Award (Modern Technologies) at UNCCD COP16** when I was 16.
+| | |
+| --- | --- |
+| **Runs on sunlight** | No wiring and no mains power, so it can stand anywhere outdoors |
+| **Knows when it's full** | A sensor in the lid reads the level live and never touches the waste |
+| **Talks to people** | A screen and status lights show its state to anyone who walks up |
+| **Keeps the air fresh** | Built-in air filtration cuts the odours around it |
+| **Affordable to build** | Low-cost, off-the-shelf parts, so it can be made in numbers |
+
+I invented, designed and built Aykah in high school. It won the UN's **Young Researchers Award (Modern Technologies) at UNCCD COP16** when I was 16, and it's protected by **Patent No. SA49506833**.
+
+**Interested in Aykah for your city, campus or company?** [Email me](mailto:nelly@nelmkt.com?subject=Aykah).
 
 ## How it works
 
@@ -57,17 +66,17 @@ flowchart LR
 - **Off-grid by design.** Solar power means no wiring to install, so the bin can go wherever people need it.
 - **Built for people, not just collectors.** The LCD and LEDs give feedback to the person throwing something away, not only to the collection team.
 
-## Build process
+## From idea to working bin
 
 1. **Concept design.** A study of how intelligent technologies could improve waste management while staying affordable and sustainable.
 2. **Digital design.** The concept became a full system design bringing sensing, renewable energy and user interaction together.
 3. **Structural prototype.** The first physical build validated the body of the bin before any electronics went in.
 4. **Electronics integration.** The controller, sensor, display, indicators, solar panel and air filtration were added and tested in stages.
-5. **Final prototype.** The finished bin brings the structure and the electronics together as one working system.
+5. **Finished bin.** The final build brings the structure and the electronics together as one working system.
 
-## Research methodology
+## Designed around real people
 
-Alongside the build, the project combined qualitative and quantitative research:
+Alongside the build, I combined qualitative and quantitative research:
 
 - Literature review
 - Prototype development and evaluation
@@ -87,6 +96,8 @@ Aykah was developed to show how emerging technologies can improve urban sustaina
 ## Recognition
 
 - **Young Researchers Award, Modern Technologies**, United Nations Convention to Combat Desertification (UNCCD) COP16, 2024, received at 16
+- **Patent No. SA49506833**, inventor: Nelly Almaktoum
+- **Bronze medal**, International Invention, Innovation & Entrepreneurship Idea Competition 2026 (i3EC’26), Malaysia, representing King Abdulaziz University
 - Featured in the [Saudi Gazette](https://saudigazette.com.sa/article/664214/saudi-arabia/how-curiosity-led-a-saudi-teenager-to-develop-a-un-award-winning-smart-waste-management-solution)
 
 ## Citation
@@ -100,7 +111,7 @@ Citation metadata is in [`CITATION.cff`](CITATION.cff).
 ## Author
 
 **Nelly F. Almaktoum**, Saudi researcher and innovator
-[GitHub](https://github.com/nelmkt) · [LinkedIn](https://www.linkedin.com/in/nelmkt/) · [ORCID](https://orcid.org/0009-0007-9887-0280)
+[GitHub](https://github.com/nelmkt) | [LinkedIn](https://www.linkedin.com/in/nelmkt/) | [ORCID](https://orcid.org/0009-0007-9887-0280)
 
 ## Licence
 
