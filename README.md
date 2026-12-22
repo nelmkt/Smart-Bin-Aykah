@@ -90,7 +90,7 @@ The aluminium body and the final carbon filter aren't included.
 
 It supports the UN goals for sustainable cities (SDG 11), responsible consumption (SDG 12) and climate action (SDG 13), and Saudi Vision 2030.
 
-**Want to pilot Aykah on your campus or in your city?** [Email me](mailto:nelly@nelmkt.com?subject=Aykah).
+**Want to pilot Aykah on your campus or in your city?** Write to me at **nelly@nelmkt.com**.
 
 ## Where it's been
 
