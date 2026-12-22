@@ -67,7 +67,7 @@ One finding stuck with me. 95% said waste management matters for health, but wha
 | Fill sensor | Designed and tried on the bench, not switched on in the bin | Install it and send live alerts |
 | Odour filter | A stand-in that shows where it goes | A real carbon filter |
 
-The first unit was made for an indoor exhibition, so it ran on wall power. I haven't measured its effect on overflow, odour or collection costs yet. A monitored pilot is how I'd find out.
+The first unit was made for an indoor exhibition, so the screen ran on wall power and the lights on a power bank. I haven't measured its effect on overflow, odour or collection costs yet. A monitored pilot is how I'd find out.
 
 ## What it costs
 
