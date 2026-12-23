@@ -2,7 +2,7 @@
 
 **The bin that shows you how.** I asked 222 people what was wrong with waste in Jeddah, then invented a bin around their answers.
 
-[![Patent](https://img.shields.io/badge/Patent-SA49506833-a855e0?style=flat)](#where-its-been)
+[![Patent](https://img.shields.io/badge/Patent-SA495068330-a855e0?style=flat)](#where-its-been)
 [![Award: UNCCD COP16](https://img.shields.io/badge/Award-UNCCD%20COP16-009EDB?style=flat)](#where-its-been)
 [![Bronze: i3EC'26](https://img.shields.io/badge/Bronze-i3EC%E2%80%9926-cd7f32?style=flat)](#where-its-been)
 [![Solar powered](https://img.shields.io/badge/Power-Solar-F5A623?style=flat)](#how-it-works)
@@ -18,7 +18,7 @@
 
 Most smart bins are built for the truck that empties them. Aykah starts with the person standing in front of it. A screen shows people what to do and lights guide them, and the same body carries its own solar power, senses how full it is and filters odours.
 
-I designed it and built the first unit in high school, with about **504 SAR** of electronics. It's protected by **Patent No. SA49506833**, and it won me the UN's **Young Researchers Award (Modern Technologies)** at UNCCD COP16 when I was 16.
+I designed it and built the first unit in high school, with about **504 SAR** of electronics. It's protected by **Patent No. SA495068330**, and it won me the UN's **Young Researchers Award (Modern Technologies)** at UNCCD COP16 when I was 16.
 
 ## How this started
 
@@ -97,7 +97,7 @@ It supports the UN goals for sustainable cities (SDG 11), responsible consumptio
 - **2024:** Young Researchers Award, Modern Technologies, at the United Nations Convention to Combat Desertification (UNCCD) COP16. I was 16, the youngest of 209 researchers and professors from 36 countries
 - **2024:** national recognition from the National Center for Meteorology and the Ministry of Environment, Water and Agriculture
 - **2026:** bronze medal at the International Invention, Innovation & Entrepreneurship Idea Competition (i3EC’26) in Malaysia, representing King Abdulaziz University
-- **Patent No. SA49506833**, inventor: Nelly Almaktoum
+- **Patent No. SA495068330**, inventor: Nelly Almaktoum
 - **In the news:** [Saudi Gazette](https://saudigazette.com.sa/article/664214/saudi-arabia/how-curiosity-led-a-saudi-teenager-to-develop-a-un-award-winning-smart-waste-management-solution)
 
 ## Citation
@@ -110,7 +110,7 @@ Citation metadata is in [`CITATION.cff`](CITATION.cff).
 
 ## Author
 
-**Nelly F. Almaktoum**, Saudi researcher and innovator
+**Nelly F. Almaktoum**, Saudi AI/ML researcher and engineer
 [GitHub](https://github.com/nelmkt) | [LinkedIn](https://www.linkedin.com/in/nelmkt/) | [ORCID](https://orcid.org/0009-0007-9887-0280)
 
 ## Licence
