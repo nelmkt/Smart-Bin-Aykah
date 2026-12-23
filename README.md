@@ -61,11 +61,11 @@ One finding stuck with me. 95% said waste management matters for health, but wha
 | Part | Today | Next version |
 | --- | --- | --- |
 | Aluminium body | Built and finished | Steel, for a longer life outdoors |
-| Screen | Working, in Arabic | More guides for the new three-colour sorting rules |
+| Screen | Working, in Arabic and English | More guides for the new three-colour sorting rules |
 | Lights | Working | Link them to the fill level |
 | Solar panel | Working, mounted on the lid | A panel the size of the whole lid |
 | Fill sensor | Working | Send live alerts to the collection team |
-| Odour filter | Carbon filter fitted | Longer-lasting cartridges |
+| Odour filter | Working, carbon filter in the side | Longer-lasting cartridges |
 
 What I haven't measured yet is how much it changes sorting, overflow and collection costs. A monitored pilot is the next step.
 
